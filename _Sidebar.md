@@ -1,4 +1,3 @@
-[Data structures]()
 + [NetworkXHierarchy]()
 + [Neo4jGraph]()
 + [TypedNeo4jGraph]()
