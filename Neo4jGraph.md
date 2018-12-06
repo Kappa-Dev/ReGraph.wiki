@@ -17,7 +17,9 @@ application-level identifiers.
 
 Instead of using labels to type nodes, we would like to use them for defining disjoint namespaces for identifiers of graph elements. 
 
-### Identifiers for graph elements. For all elements of a property graph (both nodes and
+### Identifiers for graph elements.
+
+For all elements of a property graph (both nodes and
 edges) Neo4j generates unique internal identifiers. However, these identifiers are unsuitable
 for our purposes of defining. One of the main reasons for for that is due to
 the fact the user has virtually no control over them, i.e. they are automatically allocated,
