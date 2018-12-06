@@ -1,4 +1,4 @@
-[Data structures](https://github.com/<Username>/<Project Name>/wiki)
+[Data structures]()
 + [NetworkXHierarchy]()
 + [Neo4jGraph]()
 + [TypedNeo4jGraph]()
